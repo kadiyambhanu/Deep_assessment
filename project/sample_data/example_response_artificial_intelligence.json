@@ -1,0 +1,145 @@
+{
+  "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+  "url": "https://en.wikipedia.org/wiki/Artificial_Intelligence",
+  "title": "Artificial Intelligence",
+  "summary": "Artificial intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. These processes include learning, reasoning, and self-correction. AI research has been defined as the field of study of intelligent agents, which refers to any device that perceives its environment and takes actions that maximize its chance of successfully achieving its goals.",
+  "key_entities": {
+    "people": [
+      "Alan Turing",
+      "John McCarthy",
+      "Marvin Minsky",
+      "Herbert Simon",
+      "Allen Newell",
+      "Geoffrey Hinton"
+    ],
+    "organizations": [
+      "OpenAI",
+      "DeepMind",
+      "MIT",
+      "Stanford University",
+      "Google AI"
+    ],
+    "locations": [
+      "Dartmouth College",
+      "Silicon Valley",
+      "United States"
+    ]
+  },
+  "sections": [
+    "History",
+    "Goals",
+    "Approaches",
+    "Machine learning",
+    "Deep learning",
+    "Natural language processing",
+    "Computer vision",
+    "Robotics",
+    "Applications",
+    "Ethics and safety",
+    "Future"
+  ],
+  "quiz": [
+    {
+      "question": "Who is considered the father of artificial intelligence?",
+      "options": [
+        "Alan Turing",
+        "John McCarthy",
+        "Marvin Minsky",
+        "Bill Gates"
+      ],
+      "correct_answer": "John McCarthy",
+      "explanation": "John McCarthy coined the term 'artificial intelligence' in 1956 at the Dartmouth Conference and is widely considered the father of AI.",
+      "difficulty": "medium",
+      "section": "History"
+    },
+    {
+      "question": "What does the acronym 'AI' stand for?",
+      "options": [
+        "Automated Intelligence",
+        "Artificial Intelligence",
+        "Advanced Integration",
+        "Algorithmic Innovation"
+      ],
+      "correct_answer": "Artificial Intelligence",
+      "explanation": "AI stands for Artificial Intelligence, the simulation of human intelligence in machines.",
+      "difficulty": "easy",
+      "section": "Introduction"
+    },
+    {
+      "question": "Which technique allows machines to learn from data without explicit programming?",
+      "options": [
+        "Rule-based systems",
+        "Machine learning",
+        "Expert systems",
+        "Logic programming"
+      ],
+      "correct_answer": "Machine learning",
+      "explanation": "Machine learning is a subset of AI that enables systems to learn and improve from experience without being explicitly programmed.",
+      "difficulty": "medium",
+      "section": "Machine learning"
+    },
+    {
+      "question": "What type of neural networks are particularly effective for image recognition?",
+      "options": [
+        "Recurrent Neural Networks",
+        "Convolutional Neural Networks",
+        "Generative Adversarial Networks",
+        "Feedforward Neural Networks"
+      ],
+      "correct_answer": "Convolutional Neural Networks",
+      "explanation": "Convolutional Neural Networks (CNNs) are specifically designed for processing grid-like data such as images and are highly effective for computer vision tasks.",
+      "difficulty": "hard",
+      "section": "Computer vision"
+    },
+    {
+      "question": "Which AI application helps computers understand and generate human language?",
+      "options": [
+        "Computer Vision",
+        "Natural Language Processing",
+        "Robotics",
+        "Speech Recognition"
+      ],
+      "correct_answer": "Natural Language Processing",
+      "explanation": "Natural Language Processing (NLP) is the branch of AI focused on enabling computers to understand, interpret, and generate human language.",
+      "difficulty": "easy",
+      "section": "Natural language processing"
+    },
+    {
+      "question": "What is the main concern addressed in AI ethics?",
+      "options": [
+        "Processing speed",
+        "Bias and fairness",
+        "Hardware costs",
+        "Programming languages"
+      ],
+      "correct_answer": "Bias and fairness",
+      "explanation": "AI ethics primarily addresses concerns about algorithmic bias, fairness, transparency, privacy, and the societal impact of AI systems.",
+      "difficulty": "medium",
+      "section": "Ethics and safety"
+    },
+    {
+      "question": "What landmark event occurred at Dartmouth College in 1956?",
+      "options": [
+        "First computer was invented",
+        "The term 'artificial intelligence' was coined",
+        "First robot was created",
+        "Internet was launched"
+      ],
+      "correct_answer": "The term 'artificial intelligence' was coined",
+      "explanation": "The 1956 Dartmouth Conference is considered the birthplace of AI as a field, where John McCarthy coined the term 'artificial intelligence'.",
+      "difficulty": "hard",
+      "section": "History"
+    }
+  ],
+  "related_topics": [
+    "Machine Learning",
+    "Deep Learning",
+    "Neural Networks",
+    "Computer Vision",
+    "Natural Language Processing",
+    "Robotics",
+    "Turing Test"
+  ],
+  "cached": false,
+  "created_at": "2025-10-24T11:15:00.000Z"
+}

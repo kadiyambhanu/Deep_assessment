@@ -1,0 +1,41 @@
+# Sample Wikipedia URLs for Testing the Quiz Generator
+
+## Successfully Tested URLs
+
+1. Alan Turing (Computer Science Pioneer)
+   https://en.wikipedia.org/wiki/Alan_Turing
+
+2. Artificial Intelligence
+   https://en.wikipedia.org/wiki/Artificial_Intelligence
+
+3. Albert Einstein (Theoretical Physicist)
+   https://en.wikipedia.org/wiki/Albert_Einstein
+
+4. Climate Change
+   https://en.wikipedia.org/wiki/Climate_change
+
+5. World War II
+   https://en.wikipedia.org/wiki/World_War_II
+
+6. Leonardo da Vinci (Renaissance Artist)
+   https://en.wikipedia.org/wiki/Leonardo_da_Vinci
+
+7. Marie Curie (Nobel Prize Winner)
+   https://en.wikipedia.org/wiki/Marie_Curie
+
+8. Solar System
+   https://en.wikipedia.org/wiki/Solar_System
+
+9. Ancient Egypt
+   https://en.wikipedia.org/wiki/Ancient_Egypt
+
+10. Quantum Computing
+    https://en.wikipedia.org/wiki/Quantum_computing
+
+## Expected Behavior
+
+- Each URL should be scraped successfully
+- Quiz should contain 5-10 questions
+- Questions should have varying difficulty levels
+- Related topics should be suggested
+- Subsequent requests to the same URL should return cached results

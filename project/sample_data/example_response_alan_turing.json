@@ -1,0 +1,145 @@
+{
+  "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+  "title": "Alan Turing",
+  "summary": "Alan Mathison Turing OBE FRS was an English mathematician, computer scientist, logician, cryptanalyst, philosopher and theoretical biologist. Turing was highly influential in the development of theoretical computer science, providing a formalisation of the concepts of algorithm and computation with the Turing machine.",
+  "key_entities": {
+    "people": [
+      "Alan Turing",
+      "Alonzo Church",
+      "John von Neumann",
+      "Christopher Morcom",
+      "Max Newman"
+    ],
+    "organizations": [
+      "University of Cambridge",
+      "Bletchley Park",
+      "Government Code and Cypher School",
+      "National Physical Laboratory"
+    ],
+    "locations": [
+      "Maida Vale",
+      "London",
+      "Cambridge",
+      "Manchester",
+      "Wilmslow"
+    ]
+  },
+  "sections": [
+    "Early life and education",
+    "Cryptanalysis",
+    "Turing machine",
+    "World War II",
+    "Bombe",
+    "Hut 8 and naval Enigma",
+    "Artificial intelligence",
+    "Pattern formation and mathematical biology",
+    "Personal life",
+    "Death",
+    "Legacy"
+  ],
+  "quiz": [
+    {
+      "question": "Where did Alan Turing receive his early education?",
+      "options": [
+        "King's College, Cambridge",
+        "Sherborne School",
+        "Oxford University",
+        "Princeton University"
+      ],
+      "correct_answer": "Sherborne School",
+      "explanation": "Alan Turing attended Sherborne School in Dorset from 1926 to 1931, as mentioned in the 'Early life and education' section.",
+      "difficulty": "easy",
+      "section": "Early life and education"
+    },
+    {
+      "question": "What was Alan Turing's main contribution during World War II?",
+      "options": [
+        "Developing nuclear weapons",
+        "Breaking the Enigma code",
+        "Designing fighter aircraft",
+        "Creating radar technology"
+      ],
+      "correct_answer": "Breaking the Enigma code",
+      "explanation": "Turing played a crucial role at Bletchley Park in breaking German Enigma codes, which was vital to Allied victory in the war.",
+      "difficulty": "medium",
+      "section": "World War II"
+    },
+    {
+      "question": "What is the Turing Machine?",
+      "options": [
+        "A physical computer built by Turing",
+        "A theoretical model of computation",
+        "An encryption device",
+        "A calculator for mathematical equations"
+      ],
+      "correct_answer": "A theoretical model of computation",
+      "explanation": "The Turing machine is an abstract mathematical model that defines computation, not a physical device. It's fundamental to computer science theory.",
+      "difficulty": "medium",
+      "section": "Turing machine"
+    },
+    {
+      "question": "What test did Turing propose to evaluate machine intelligence?",
+      "options": [
+        "The Intelligence Quotient Test",
+        "The Turing Test",
+        "The Logic Test",
+        "The Computing Test"
+      ],
+      "correct_answer": "The Turing Test",
+      "explanation": "The Turing Test, proposed in his 1950 paper 'Computing Machinery and Intelligence', evaluates a machine's ability to exhibit intelligent behavior equivalent to, or indistinguishable from, that of a human.",
+      "difficulty": "easy",
+      "section": "Artificial intelligence"
+    },
+    {
+      "question": "What machine did Turing help design to crack Enigma codes?",
+      "options": [
+        "The Colossus",
+        "The Bombe",
+        "The ENIAC",
+        "The Difference Engine"
+      ],
+      "correct_answer": "The Bombe",
+      "explanation": "Turing designed the electromechanical device called the Bombe, which was used to find Enigma settings and decrypt German messages.",
+      "difficulty": "hard",
+      "section": "Bombe"
+    },
+    {
+      "question": "In what year did Alan Turing die?",
+      "options": [
+        "1952",
+        "1954",
+        "1956",
+        "1950"
+      ],
+      "correct_answer": "1954",
+      "explanation": "Alan Turing died on 7 June 1954 at the age of 41 in Wilmslow, Cheshire, England.",
+      "difficulty": "medium",
+      "section": "Death"
+    },
+    {
+      "question": "Which university awarded Turing a doctorate?",
+      "options": [
+        "Cambridge University",
+        "Oxford University",
+        "Princeton University",
+        "Manchester University"
+      ],
+      "correct_answer": "Princeton University",
+      "explanation": "Turing earned his Ph.D. from Princeton University in 1938 under the supervision of Alonzo Church.",
+      "difficulty": "hard",
+      "section": "Early life and education"
+    }
+  ],
+  "related_topics": [
+    "Cryptography",
+    "Enigma machine",
+    "Bletchley Park",
+    "Artificial Intelligence",
+    "Computer Science History",
+    "Turing Award",
+    "World War II codebreaking"
+  ],
+  "cached": false,
+  "created_at": "2025-10-24T10:30:00.000Z"
+}
